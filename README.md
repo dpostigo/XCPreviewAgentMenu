@@ -63,11 +63,11 @@ On macOS 27, `ViewBridge` swizzles `-[NSWindow styleMask]` inside `XCPreviewAgen
 
 ## Installation
 
-Add `XCPreviewAgentMenu` to your `Package.swift` (placeholder URL until published to GitHub):
+Add `XCPreviewAgentMenu` to your `Package.swift`:
 
 ```swift
 dependencies: [
-  .package(url: "https://github.com/dpostigo/XCPreviewAgentMenu", from: "0.1.0")
+  .package(url: "https://github.com/dpostigo/XCPreviewAgentMenu.git", from: "0.1.0")
 ]
 ```
 
